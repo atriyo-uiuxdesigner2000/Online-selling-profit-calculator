@@ -1,0 +1,6 @@
+{
+  "name": "NetMargin",
+  "description": "Calm, zero-API e-commerce profit margin, marketplace fee, RTO loss, and break-even ROAS calculator for Amazon, Flipkart, Meesho, and Shopify sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
